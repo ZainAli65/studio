@@ -34,8 +34,8 @@ export function Header() {
   );
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-4 z-50 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="flex h-20 items-center justify-between rounded-2xl border border-border/40 bg-background/95 px-8 shadow-lg backdrop-blur-sm supports-[backdrop-filter]:bg-background/60">
         <Logo />
         <nav className="hidden items-center gap-6 md:flex">
           <NavLinkItems />

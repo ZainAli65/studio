@@ -15,28 +15,28 @@ const testimonials = [
       'TaskAway has revolutionized how our team manages projects. The AI credit allocation is a game-changer for balancing workloads!',
     name: 'Sarah L.',
     title: 'Project Manager, TechCorp',
-    avatar: 'https://placehold.co/100x100.png',
+    avatar: '/assets/Review.png',
   },
   {
     quote:
       "I've tried every task manager out there, and nothing comes close to the simplicity and power of TaskAway. The interface is beautiful and intuitive.",
     name: 'Mike R.',
     title: 'Freelance Developer',
-    avatar: 'https://placehold.co/100x100.png',
+    avatar: '/assets/Review.png',
   },
   {
     quote:
       'The color-coded statuses and clean layout help me stay organized and focused. I can finally see all my tasks at a glance.',
     name: 'Jessica M.',
     title: 'Marketing Director, InnovateCo',
-    avatar: 'https://placehold.co/100x100.png',
+    avatar: '/assets/Review.png',
   },
   {
     quote:
       'As a student, TaskAway helps me keep track of all my assignments and deadlines. It\'s simple, effective, and the free plan is perfect for me.',
     name: 'David C.',
     title: 'University Student',
-    avatar: 'https://placehold.co/100x100.png',
+    avatar: '/assets/Review.png',
   },
 ];
 
@@ -54,7 +54,7 @@ export function Testimonials() {
           <h2 className="font-headline text-3xl font-extrabold text-white sm:text-4xl">
             Loved by Teams and Individuals
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl rounded-lg border border-white/20 bg-primary/20 p-4 text-lg text-gray-200 shadow-sm backdrop-blur-sm">
+          <p className="mx-auto mt-4 max-w-2xl rounded-lg border border-primary/20 bg-primary/10 p-4 text-lg text-foreground/90 shadow-sm backdrop-blur-sm">
             Don't just take our word for it. Here's what our users have to say.
           </p>
         </div>

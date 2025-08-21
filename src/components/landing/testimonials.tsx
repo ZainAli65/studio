@@ -53,7 +53,7 @@ export function Testimonials() {
           <h2 className="font-headline text-3xl font-extrabold text-white sm:text-4xl">
             Loved by Teams and Individuals
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl rounded-lg border border-primary/20 bg-primary/10 p-4 text-lg text-primary-foreground/90 shadow-sm backdrop-blur-sm">
+          <p className="mx-auto mt-4 max-w-2xl text-lg text-primary-foreground/90">
             Don't just take our word for it. Here's what our users have to say.
           </p>
         </div>
@@ -83,7 +83,7 @@ export function Testimonials() {
                       <div className="mt-6 flex items-center">
                         <Avatar className="h-12 w-12 border-2 border-primary">
                           <AvatarImage
-                            src={testimonial.avatar}
+                            src={'/assets/Review.png'}
                             alt={testimonial.name}
                             data-ai-hint="person"
                            />

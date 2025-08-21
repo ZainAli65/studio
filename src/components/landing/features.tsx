@@ -62,7 +62,7 @@ export function Features() {
           <h2 className="font-headline text-3xl font-extrabold text-gray-900 dark:text-white sm:text-4xl">
             Everything You Need to Succeed
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground rounded-lg border bg-card p-4 shadow-sm">
             TaskAway provides a powerful suite of tools to help you and your team achieve your goals faster.
           </p>
         </div>

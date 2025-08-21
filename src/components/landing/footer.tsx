@@ -16,6 +16,7 @@ export function Footer() {
       links: [
         { name: 'Features', href: '#features' },
         { name: 'Pricing', href: '#pricing' },
+        { name: 'Contact', href: '#contact' },
       ],
     },
     {
@@ -23,7 +24,7 @@ export function Footer() {
       links: [
         { name: 'About Us', href: '#' },
         { name: 'Careers', href: '#' },
-        { name: 'Contact', href: '#contact' },
+        { name: 'Blog', href: '#' },
       ],
     },
     {
@@ -38,29 +39,22 @@ export function Footer() {
   return (
     <footer className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 my-8">
       <div className="rounded-2xl border border-border/40 bg-background/95 p-8 shadow-lg backdrop-blur-sm supports-[backdrop-filter]:bg-background/60">
-        <div className="xl:grid xl:grid-cols-3 xl:gap-8">
-          <div className="space-y-8 xl:col-span-1">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+          <div className="lg:col-span-4 xl:col-span-5">
             <Logo />
-            <p className="text-base text-muted-foreground">
-              The smart way to manage your tasks.
+            <p className="mt-4 text-base text-muted-foreground">
+              The smart way to manage your tasks and elevate your productivity.
             </p>
-            <div className="flex space-x-6">
-              {socialLinks.map((item) => (
-                <a key={item.name} href={item.href} className="text-muted-foreground hover:text-primary">
-                  <span className="sr-only">{item.name}</span>
-                  {item.icon}
-                </a>
-              ))}
-            </div>
           </div>
-          <div className="mt-12 grid grid-cols-2 gap-8 xl:col-span-2 xl:mt-0">
-            <div className="md:grid md:grid-cols-2 md:gap-8">
-              <div>
-                <h3 className="font-headline text-sm font-semibold tracking-wider text-gray-500 uppercase">
-                  {footerNav[0].title}
+
+          <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:col-span-8 xl:col-span-7">
+            {footerNav.map((section) => (
+              <div key={section.title}>
+                <h3 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">
+                  {section.title}
                 </h3>
                 <ul className="mt-4 space-y-4">
-                  {footerNav[0].links.map((link) => (
+                  {section.links.map((link) => (
                     <li key={link.name}>
                       <Link href={link.href} className="text-base text-muted-foreground hover:text-primary">
                         {link.name}
@@ -69,41 +63,20 @@ export function Footer() {
                   ))}
                 </ul>
               </div>
-              <div className="mt-12 md:mt-0">
-                <h3 className="font-headline text-sm font-semibold tracking-wider text-gray-500 uppercase">
-                  {footerNav[1].title}
-                </h3>
-                <ul className="mt-4 space-y-4">
-                  {footerNav[1].links.map((link) => (
-                    <li key={link.name}>
-                      <a href={link.href} className="text-base text-muted-foreground hover:text-primary">
-                        {link.name}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-            <div className="md:grid md:grid-cols-1 md:gap-8">
-              <div>
-                <h3 className="font-headline text-sm font-semibold tracking-wider text-gray-500 uppercase">
-                  {footerNav[2].title}
-                </h3>
-                <ul className="mt-4 space-y-4">
-                  {footerNav[2].links.map((link) => (
-                    <li key={link.name}>
-                      <a href={link.href} className="text-base text-muted-foreground hover:text-primary">
-                        {link.name}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
-        <div className="mt-12 border-t border-border pt-8">
-          <p className="text-base text-muted-foreground xl:text-center">
+        
+        <div className="mt-12 border-t border-border pt-8 flex flex-col items-center gap-6 sm:flex-row sm:justify-between">
+          <div className="flex space-x-6">
+              {socialLinks.map((item) => (
+                <a key={item.name} href={item.href} className="text-muted-foreground hover:text-primary">
+                  <span className="sr-only">{item.name}</span>
+                  {item.icon}
+                </a>
+              ))}
+            </div>
+          <p className="text-base text-muted-foreground">
             &copy; {new Date().getFullYear()} TaskAway, Inc. All rights reserved.
           </p>
         </div>

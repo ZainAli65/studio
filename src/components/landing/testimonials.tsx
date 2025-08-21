@@ -42,13 +42,19 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section id="testimonials" className="bg-secondary py-20 sm:py-24 lg:py-32">
-      <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section
+      id="testimonials"
+      className="relative bg-cover bg-center bg-no-repeat py-20 sm:py-24 lg:py-32"
+      style={{ backgroundImage: "url('https://placehold.co/1920x1080.png')" }}
+      data-ai-hint="office team working"
+    >
+      <div className="absolute inset-0 bg-black/60" />
+      <div className="relative z-10 container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
-          <h2 className="font-headline text-3xl font-extrabold text-gray-900 dark:text-white sm:text-4xl">
+          <h2 className="font-headline text-3xl font-extrabold text-white sm:text-4xl">
             Loved by Teams and Individuals
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+          <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-200">
             Don't just take our word for it. Here's what our users have to say.
           </p>
         </div>
@@ -63,7 +69,7 @@ export function Testimonials() {
             {testimonials.map((testimonial, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-4">
-                  <Card className="h-full">
+                  <Card className="h-full bg-background/80 backdrop-blur-sm">
                     <CardContent className="flex h-full flex-col items-center justify-center p-6 text-center">
                       <div className="flex pb-2">
                         {[...Array(5)].map((_, i) => (
@@ -83,7 +89,7 @@ export function Testimonials() {
                           <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
                         </Avatar>
                         <div className="ml-4 text-left">
-                          <p className="font-semibold">{testimonial.name}</p>
+                          <p className="font-semibold text-foreground">{testimonial.name}</p>
                           <p className="text-sm text-muted-foreground">
                             {testimonial.title}
                           </p>
@@ -95,8 +101,8 @@ export function Testimonials() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="absolute left-[-50px] top-1/2 -translate-y-1/2 fill-black" />
-          <CarouselNext className="absolute right-[-50px] top-1/2 -translate-y-1/2 fill-black" />
+          <CarouselPrevious className="absolute left-[-50px] top-1/2 -translate-y-1/2 text-white fill-white" />
+          <CarouselNext className="absolute right-[-50px] top-1/2 -translate-y-1/2 text-white fill-white" />
         </Carousel>
       </div>
     </section>

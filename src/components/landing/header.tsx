@@ -40,10 +40,15 @@ export function Header() {
         <nav className="hidden items-center gap-6 md:flex">
           <NavLinkItems />
         </nav>
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2">
+           <Button variant="ghost" asChild className="hidden md:flex">
+            <Link href="/login">
+              Sign In
+            </Link>
+          </Button>
           <Button asChild className="hidden md:flex">
             <Link href="#contact">
-              Get Started
+              Get Started Free
               <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
           </Button>
@@ -56,13 +61,23 @@ export function Header() {
                 </Button>
               </SheetTrigger>
               <SheetContent side="right">
-                <div className="mt-8 flex flex-col items-start gap-6">
-                  <NavLinkItems isMobile />
-                  <Button asChild size="lg" className="w-full">
-                    <Link href="#contact" onClick={() => setIsOpen(false)}>
-                      Get Started
-                    </Link>
-                  </Button>
+                 <div className="p-4">
+                  <div className="mb-8">
+                    <Logo />
+                  </div>
+                  <div className="flex flex-col items-start gap-y-6">
+                    <NavLinkItems isMobile />
+                    <Button asChild size="lg" className="w-full">
+                      <Link href="#contact" onClick={() => setIsOpen(false)}>
+                        Get Started Free
+                      </Link>
+                    </Button>
+                     <Button variant="outline" asChild size="lg" className="w-full">
+                      <Link href="/login" onClick={() => setIsOpen(false)}>
+                        Sign In
+                      </Link>
+                    </Button>
+                  </div>
                 </div>
               </SheetContent>
             </Sheet>

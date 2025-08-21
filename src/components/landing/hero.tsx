@@ -11,7 +11,7 @@ export function Hero() {
           <span className="block">Manage Your Tasks,</span>
           <span className="block text-primary">Not Your Time</span>
         </h1>
-        <p className="mx-auto mt-6 max-w-lg text-lg text-gray-700 dark:text-gray-200 sm:max-w-3xl md:text-xl">
+        <p className="mx-auto mt-6 max-w-lg rounded-lg border bg-primary/10 p-4 text-lg text-muted-foreground shadow-sm sm:max-w-3xl md:text-xl">
           TaskAway streamlines your workflow and enhances collaboration. Focus on what truly matters.
         </p>
         <div className="mx-auto mt-10 max-w-sm sm:flex sm:max-w-none sm:justify-center">

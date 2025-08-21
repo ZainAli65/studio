@@ -1,6 +1,6 @@
 import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { LayoutGrid, Cpu, Palette, Trash2, Settings, Users } from 'lucide-react';
+import { LayoutGrid, Palette, Trash2, Settings, Users } from 'lucide-react';
 import Image from 'next/image';
 
 const features = [

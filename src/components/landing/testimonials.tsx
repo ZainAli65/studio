@@ -54,7 +54,7 @@ export function Testimonials() {
           <h2 className="font-headline text-3xl font-extrabold text-white sm:text-4xl">
             Loved by Teams and Individuals
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-gray-200 rounded-lg border border-white/20 bg-black/20 p-4 shadow-sm backdrop-blur-sm">
+          <p className="mx-auto mt-4 max-w-2xl rounded-lg border border-white/20 bg-primary/20 p-4 text-lg text-gray-200 shadow-sm backdrop-blur-sm">
             Don't just take our word for it. Here's what our users have to say.
           </p>
         </div>

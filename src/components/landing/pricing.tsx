@@ -54,7 +54,7 @@ export function Pricing() {
           <h2 className="font-headline text-3xl font-extrabold text-gray-900 dark:text-white sm:text-4xl">
             Find the Perfect Plan
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground rounded-lg border bg-card p-4 shadow-sm">
+          <p className="mx-auto mt-4 max-w-2xl rounded-lg border bg-primary/10 p-4 text-lg text-muted-foreground shadow-sm">
             Start for free and scale as you grow. All plans include our core features.
           </p>
         </div>

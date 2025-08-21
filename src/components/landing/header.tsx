@@ -23,8 +23,8 @@ export function Header() {
           key={link.href}
           href={link.href}
           onClick={() => setIsOpen(false)}
-          className={`font-medium text-muted-foreground transition-colors hover:text-primary ${
-            isMobile ? 'block py-2 text-lg' : ''
+          className={`rounded-lg px-4 py-2 font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-primary ${
+            isMobile ? 'block w-full text-left text-lg' : ''
           }`}
         >
           {link.label}
@@ -37,7 +37,7 @@ export function Header() {
     <header className="sticky top-4 z-50 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
       <div className="flex h-20 items-center justify-between rounded-2xl border border-border/40 bg-background/95 px-8 shadow-lg backdrop-blur-sm supports-[backdrop-filter]:bg-background/60">
         <Logo />
-        <nav className="hidden items-center gap-6 md:flex">
+        <nav className="hidden items-center gap-2 md:flex">
           <NavLinkItems />
         </nav>
         <div className="flex items-center gap-2">
@@ -65,18 +65,20 @@ export function Header() {
                   <div className="mb-8">
                     <Logo />
                   </div>
-                  <div className="flex flex-col items-start gap-y-6">
+                  <div className="flex flex-col items-start gap-y-2">
                     <NavLinkItems isMobile />
-                    <Button asChild size="lg" className="w-full">
-                      <Link href="#contact" onClick={() => setIsOpen(false)}>
-                        Get Started Free
-                      </Link>
-                    </Button>
-                     <Button variant="outline" asChild size="lg" className="w-full">
-                      <Link href="/login" onClick={() => setIsOpen(false)}>
-                        Sign In
-                      </Link>
-                    </Button>
+                    <div className="mt-6 w-full space-y-2">
+                      <Button asChild size="lg" className="w-full">
+                        <Link href="#contact" onClick={() => setIsOpen(false)}>
+                          Get Started Free
+                        </Link>
+                      </Button>
+                      <Button variant="outline" asChild size="lg" className="w-full">
+                        <Link href="/login" onClick={() => setIsOpen(false)}>
+                          Sign In
+                        </Link>
+                      </Button>
+                    </div>
                   </div>
                 </div>
               </SheetContent>

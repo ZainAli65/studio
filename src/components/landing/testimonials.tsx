@@ -68,19 +68,21 @@ export function Testimonials() {
           <CarouselContent>
             {testimonials.map((testimonial, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                <div className="p-4">
-                  <Card className="h-full bg-background/80 backdrop-blur-sm">
-                    <CardContent className="flex h-full flex-col items-center justify-center p-6 text-center">
-                      <div className="flex pb-2">
-                        {[...Array(5)].map((_, i) => (
-                          <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
-                        ))}
+                <div className="p-4 h-full">
+                  <Card className="flex flex-col h-full bg-background/80 backdrop-blur-sm border-white/20 shadow-xl transition-all duration-300 ease-in-out hover:bg-background/90 hover:scale-105">
+                    <CardContent className="flex flex-col flex-grow p-6">
+                      <div className="flex-grow">
+                        <div className="flex pb-4">
+                          {[...Array(5)].map((_, i) => (
+                            <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
+                          ))}
+                        </div>
+                        <blockquote className="text-lg font-medium text-foreground">
+                          "{testimonial.quote}"
+                        </blockquote>
                       </div>
-                      <p className="flex-grow text-base text-muted-foreground">
-                        "{testimonial.quote}"
-                      </p>
-                      <div className="mt-4 flex items-center">
-                        <Avatar className="h-12 w-12">
+                      <div className="mt-6 flex items-center">
+                        <Avatar className="h-12 w-12 border-2 border-primary">
                           <AvatarImage
                             src={testimonial.avatar}
                             alt={testimonial.name}

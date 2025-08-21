@@ -4,7 +4,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'TaskAway - Your Ultimate Task Management Solution',
-  description: 'Streamline your workflow with AI-powered task management, customizable dashboards, and seamless collaboration.',
+  description: 'Streamline your workflow with AI-powered task management and seamless collaboration.',
   keywords: ['task management', 'productivity', 'AI', 'collaboration', 'to-do list', 'project management'],
 };
 

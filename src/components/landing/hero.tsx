@@ -11,9 +11,7 @@ export function Hero() {
           <span className="block text-primary">Not Your Time</span>
         </h1>
         <p className="mx-auto mt-6 max-w-lg text-lg text-muted-foreground sm:max-w-3xl md:text-xl">
-          TaskAway streamlines your workflow with AI-powered credit allocation,
-          customizable dashboards, and seamless collaboration. Focus on what
-          matters.
+          TaskAway streamlines your workflow with AI-powered credit allocation and seamless collaboration. Focus on what matters.
         </p>
         <div className="mx-auto mt-10 max-w-sm sm:flex sm:max-w-none sm:justify-center">
           <div className="space-y-4 sm:mx-auto sm:inline-grid sm:grid-cols-2 sm:gap-5 sm:space-y-0">

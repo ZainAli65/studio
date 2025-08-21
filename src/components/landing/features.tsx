@@ -5,16 +5,6 @@ import Image from 'next/image';
 
 const features = [
   {
-    icon: <LayoutGrid className="h-8 w-8 text-primary" />,
-    title: 'Customizable Dashboard Widgets',
-    description: 'Personalize your workspace with a user-friendly, drag-and-drop layout. Arrange widgets to fit your workflow and enhance productivity.',
-    image: {
-      src: 'https://placehold.co/600x400.png',
-      alt: 'A customizable dashboard with various widgets.',
-      "data-ai-hint": "dashboard interface"
-    },
-  },
-  {
     icon: <Palette className="h-8 w-8 text-primary" />,
     title: 'Color-Coded Task Status',
     description: 'Visually track your tasks with intuitive color codes. Instantly know the status of any task and manage your workflow with ease.',
@@ -56,7 +46,7 @@ export function Features() {
             TaskAway provides a powerful suite of tools to help you and your team achieve your goals faster.
           </p>
         </div>
-        <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-2">
           {features.map((feature) => (
             <Card key={feature.title} className="flex transform flex-col bg-card transition-transform duration-300 hover:scale-105 hover:shadow-xl">
               <CardHeader>

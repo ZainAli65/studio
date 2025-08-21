@@ -36,8 +36,8 @@ export function Footer() {
   ];
 
   return (
-    <footer className="bg-background border-t">
-      <div className="container mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <footer className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 my-8">
+      <div className="rounded-2xl border border-border/40 bg-background/95 p-8 shadow-lg backdrop-blur-sm supports-[backdrop-filter]:bg-background/60">
         <div className="xl:grid xl:grid-cols-3 xl:gap-8">
           <div className="space-y-8 xl:col-span-1">
             <Logo />
@@ -104,7 +104,7 @@ export function Footer() {
         </div>
         <div className="mt-12 border-t border-border pt-8">
           <p className="text-base text-muted-foreground xl:text-center">
-            &copy; {new Date().getFullYear()} Task, Inc. All rights reserved.
+            &copy; {new Date().getFullYear()} TaskAway, Inc. All rights reserved.
           </p>
         </div>
       </div>

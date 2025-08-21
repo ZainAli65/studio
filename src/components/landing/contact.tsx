@@ -1,33 +1,23 @@
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export function Contact() {
   return (
     <section id="contact" className="bg-secondary">
       <div className="container mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-        <div className="relative overflow-hidden rounded-2xl bg-primary px-6 py-12 shadow-xl sm:px-12 sm:py-20">
-          <div aria-hidden="true" className="absolute inset-0 -mt-72 sm:-mt-32 md:mt-0">
-            <svg
-              className="absolute inset-0 h-full w-full"
-              preserveAspectRatio="xMidYMid slice"
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 1463 360"
-            >
-              <path
-                className="text-primary/50 text-opacity-20"
-                fill="currentColor"
-                d="M-82.673 72l1761.849 472.086-134.327 501.315-1761.85-472.086z"
-              />
-              <path
-                className="text-primary/70 text-opacity-20"
-                fill="currentColor"
-                d="M-217.088 544.086L1544.761 72l134.327 501.316-1761.849 472.086z"
-              />
-            </svg>
-          </div>
-          <div className="relative">
+        <div className="relative overflow-hidden rounded-2xl bg-primary shadow-xl">
+          <Image
+            src="https://placehold.co/1200x400.png"
+            alt="Team collaborating"
+            layout="fill"
+            objectFit="cover"
+            className="absolute inset-0"
+            data-ai-hint="team collaboration"
+          />
+          <div className="absolute inset-0 bg-black/50" />
+          <div className="relative p-12 sm:p-20">
             <div className="text-center">
               <h2 className="font-headline text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
                 Ready to take control?

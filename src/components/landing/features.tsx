@@ -5,11 +5,6 @@ import Image from 'next/image';
 
 const features = [
   {
-    icon: <Cpu className="h-8 w-8 text-primary" />,
-    title: 'AI-Powered Credit Allocation',
-    description: 'Our AI assesses task complexity to automatically assign credit values, balancing workloads and streamlining your submission process.',
-  },
-  {
     icon: <LayoutGrid className="h-8 w-8 text-primary" />,
     title: 'Customizable Dashboard Widgets',
     description: 'Personalize your workspace with a user-friendly, drag-and-drop layout. Arrange widgets to fit your workflow and enhance productivity.',

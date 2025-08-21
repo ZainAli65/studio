@@ -22,7 +22,6 @@ export function Header() {
 
   const navLinks = [
     { href: '#features', label: 'Features' },
-    { href: '#tool', label: 'Tool' },
     { href: '#pricing', label: 'Plans' },
     { href: '#contact', label: 'Contact' },
   ];

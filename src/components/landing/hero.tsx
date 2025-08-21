@@ -18,8 +18,8 @@ export function Hero() {
         <div className="mx-auto mt-10 max-w-sm sm:flex sm:max-w-none sm:justify-center">
           <div className="space-y-4 sm:mx-auto sm:inline-grid sm:grid-cols-2 sm:gap-5 sm:space-y-0">
             <Button size="lg" asChild>
-              <Link href="#tool">
-                Try The AI Tool
+              <Link href="#contact">
+                Get Started
                 <ArrowRight className="ml-2" />
               </Link>
             </Button>

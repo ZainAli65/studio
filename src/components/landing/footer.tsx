@@ -23,7 +23,6 @@ export function Footer() {
       links: [
         { name: 'Features', href: '#features' },
         { name: 'Pricing', href: '#pricing' },
-        { name: 'AI Tool', href: '#tool' },
       ],
     },
     {

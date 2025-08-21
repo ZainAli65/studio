@@ -9,12 +9,11 @@ export function Contact() {
       <div className="container mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
         <div className="relative overflow-hidden rounded-2xl bg-primary shadow-xl">
           <Image
-            src="https://placehold.co/1200x400.png"
+            src="/assets/Started.png"
             alt="Team collaborating"
             layout="fill"
             objectFit="cover"
             className="absolute inset-0"
-            data-ai-hint="team collaboration"
           />
           <div className="absolute inset-0 bg-black/50" />
           <div className="relative p-12 sm:p-20">

@@ -9,7 +9,7 @@ const features = [
     title: 'Color-Coded Task Status',
     description: 'Visually track your tasks with intuitive color codes. Instantly know the status of any task and manage your workflow with ease.',
     image: {
-      src: 'https://placehold.co/600x400.png',
+      src: '/assets/Task.png',
       alt: 'Color coded task board',
       'data-ai-hint': 'task board',
     },
@@ -27,7 +27,7 @@ const features = [
     title: 'Full Data Control',
     description: 'Your data is yours. Manually delete information or set automatic deletion schedules to maintain privacy and control.',
     image: {
-      src: 'https://placehold.co/600x400.png',
+      src: '/assets/Task.png',
       alt: 'Data privacy settings screen',
       'data-ai-hint': 'data privacy',
     },
@@ -37,7 +37,7 @@ const features = [
     title: 'Modern & Responsive',
     description: 'Enjoy a visually appealing, fast, and easy-to-navigate design that works flawlessly across all browsers and devices.',
      image: {
-      src: 'https://placehold.co/600x400.png',
+      src: '/assets/Task.png',
       alt: 'App shown on different devices',
       'data-ai-hint': 'responsive design',
     },
@@ -47,7 +47,7 @@ const features = [
     title: 'Seamless Collaboration',
     description: 'Invite team members, assign tasks, and track progress together. TaskAway is built for teams of all sizes.',
      image: {
-      src: 'https://placehold.co/600x400.png',
+      src: '/assets/Task.png',
       alt: 'Team members collaborating on a project',
       'data-ai-hint': 'team collaboration',
     },

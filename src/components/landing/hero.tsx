@@ -4,7 +4,7 @@ import { ArrowRight } from 'lucide-react';
 
 export function Hero() {
   return (
-    <section className="relative bg-cover bg-center bg-no-repeat" style={{ backgroundImage: "url('https://placehold.co/1920x1080.png')" }} data-ai-hint="workspace background">
+    <section className="relative bg-cover bg-center bg-no-repeat" style={{ backgroundImage: "url('https://placehold.co/1920x1080.png')" }} data-ai-hint="modern workspace">
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 container mx-auto max-w-7xl px-4 py-20 text-center sm:px-6 sm:py-24 lg:py-32 lg:px-8">
         <h1 className="font-headline text-4xl font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">

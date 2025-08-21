@@ -1,9 +1,17 @@
+'use client';
+
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Twitter, Github, Linkedin } from 'lucide-react';
 import { Logo } from './logo';
 
-
 export function Footer() {
+  const [currentYear, setCurrentYear] = useState(new Date().getFullYear());
+
+  useEffect(() => {
+    setCurrentYear(new Date().getFullYear());
+  }, []);
+
   const socialLinks = [
     { name: 'Twitter', icon: <Twitter className="h-6 w-6" />, href: '#' },
     { name: 'GitHub', icon: <Github className="h-6 w-6" />, href: '#' },
@@ -77,7 +85,7 @@ export function Footer() {
               ))}
             </div>
           <p className="text-base text-muted-foreground">
-            &copy; {new Date().getFullYear()} TaskAway, Inc. All rights reserved.
+            &copy; {currentYear} TaskAway, Inc. All rights reserved.
           </p>
         </div>
       </div>
